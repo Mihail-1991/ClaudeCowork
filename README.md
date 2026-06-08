@@ -2,7 +2,7 @@
 
 A workspace for collaborating with Claude Code.
 
-## Geting Started
+## Getting Started
 
 1. Clone this repository
 2. Open in your editor of choice
@@ -10,9 +10,9 @@ A workspace for collaborating with Claude Code.
 
 ## Features
 
-- Fast iteration with AI assitance
+- Fast iteration with AI assistance
 - Git-based workflow
-- PR-driven developement
+- PR-driven development
 
 ## Usage
 
